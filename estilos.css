@@ -1,0 +1,195 @@
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+body{
+
+    background-color:#eeeeee;
+    background-image:linear-gradient(rgb(224, 9, 9),#d8f0ff);
+
+
+}
+
+
+#titulo{
+
+    color:white;
+    font-size:35px;
+    font-weight:bold;
+
+}
+
+header,
+footer{
+
+    color:white;
+
+}
+
+h1,
+h2{
+
+    text-align:center;
+
+}
+
+
+
+header{
+
+    background-color:#74d5f5;
+    border:2px solid #3498db;
+    border-radius:8px;
+    padding:20px;
+    margin-bottom:15px;
+
+}
+
+
+nav{
+
+    background-color:#dff5c5;
+    border:2px solid #8db255;
+    border-radius:5px;
+    padding:12px;
+    margin-top:15px;
+    display: flexbox;
+
+}
+
+
+
+nav a{
+
+    color:black;
+    text-decoration:none;
+    margin:20px;
+    font-weight:bold;
+
+}
+
+
+nav a:hover{
+
+    color:red;
+
+}
+
+nav:hover{
+    box-shadow:10px 10px 100px rgb(94, 255, 0);
+    cursor:pointer;
+    transform:translateY(-10px);
+}
+
+
+
+main{
+
+   display:flex;
+    justify-content:space-between;
+    align-items:stretch;
+    gap:15px;
+
+}
+
+article{
+
+    width:70%;
+    background-color:#b7cff8;
+    border:2px solid #5f8cc7;
+    border-radius:8px;
+    padding:15px;
+    display: flexbox;
+
+}
+
+
+.contenido{
+
+    background-color:#f8b562;
+    border:2px solid #d19039;
+    border-radius:8px;
+    padding:20px;
+    margin:15px 0;
+    height:220px;
+
+}
+
+
+section img{
+
+    display:block;
+    width:100px;
+    max-width:100%;
+    margin:10px auto;
+    border-radius:10px;
+    display: flexbox;
+
+}
+
+section p{
+
+    text-align:center;
+    width: 600px;
+    
+
+}
+
+
+section:hover{
+
+    box-shadow:5px 5px 10px rgb(255, 188, 2);
+    cursor:pointer;
+    transform:translateY(-10px);
+
+}
+
+
+aside{
+
+    width:30%;
+    background-color:#d3baf7;
+    border:2px solid #8c6cc5;
+    border-radius:8px;
+    padding:15px;
+
+    display:flex;
+    flex-direction:column;
+
+}
+aside:hover{
+    box-shadow:10px 10px 100px rgb(19, 2, 255);
+    cursor:pointer;
+    transform:translateY(-10px);
+}
+
+aside p{
+
+    text-align:justify;
+
+}
+
+footer{
+
+    background-color:#78f574;
+    border:2px solid #3498db;
+    border-radius:8px;
+    margin-top:15px;
+    padding:20px;
+    text-align:center;
+    display: flexbox;
+
+}
+
+footer:hover{
+    box-shadow:5px 5px 10px rgb(2, 255, 36);
+    cursor:pointer;
+}
